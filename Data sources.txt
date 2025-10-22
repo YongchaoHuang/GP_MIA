@@ -1,0 +1,11 @@
+﻿Data sources
+
+1. Synthetic data: see code
+
+2. Fraud detection: https://www.openml.org/d/46455
+
+3. CIFAR-10: https://docs.pytorch.org/vision/main/generated/torchvision.datasets.CIFAR10.html
+
+4. Language model: https://huggingface.co/datasets/Salesforce/wikitext/viewer/wikitext-2-raw-v1
+
+
